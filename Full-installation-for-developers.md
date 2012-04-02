@@ -1,0 +1,12 @@
+(this page is under construction)
+
+Sections A and B will be necessary if you want to start programming part of the core of kPAX. That is the services which allow to communicate external programs (e.g. games, mobile/web apps, elgg plugins, etc.) with the platform, the data base, etc. These services are pregrammed in Java.
+
+# A Java-based programming infrastructure
+
+1. Download and install  [Java Platform, Enterprise Edition (Java EE) 6](http://www.oracle.com/technetwork/java/javaee/downloads/index.html). Do not worry about glassfish3 configuration (wich comes in the installation) since it will not be used.
+2. Download and install [eclipse](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/indigo/SR2/eclipse-jee-indigo-SR2-win32.zip) (or another IDE/editor. Notice that the present documentation is prepared for eclipse) Configure the environment variables if you want to work with the system console.
+3. Download and install [maven 3.0.3 or later](http://http://maven.apache.org/). Follow the instructions in [the maven installation web](http://maven.apache.org/download.html#Installation).
+(**Aquí no he afegit la variable d'entorn MAVEN_OPTS. S'han d'afegir???**)
+4. Download and install [jBoss 4.2.3](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/). Notice that this is not the latest version of jBoss. The zip file can be unziped wherever you want. Then, from eclipse (or other) configure it following these [instructions](http://ist.berkeley.edu/as-ag/tools/howto/jboss-eclipse.html). Do not worry about the Prerequisites. Only follow the "Create a localhost-only server configuration in Eclipse" section.
+

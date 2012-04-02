@@ -1,4 +1,4 @@
-(this page is under construction)
+**(this page is under construction)**
 
 Sections A and B will be necessary if you want to start programming part of the core of kPAX. That is the services which allow to communicate external programs (e.g. games, mobile/web apps, elgg plugins, etc.) with the platform, the data base, etc. These services are pregrammed in Java.
 

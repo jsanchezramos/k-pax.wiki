@@ -2,7 +2,7 @@
 
 Sections A and B will be necessary if you want to start programming part of the core of kPAX. That is the services which allow to communicate external programs (e.g. games, mobile/web apps, elgg plugins, etc.) with the platform, the data base, etc. These services are pregrammed in Java.
 
-# A Java-based programming infrastructure
+# A. Java-based programming infrastructure
 
 1. Download and install  [Java Platform, Enterprise Edition (Java EE) 6](http://www.oracle.com/technetwork/java/javaee/downloads/index.html). Do not worry about glassfish3 configuration (wich comes in the installation) since it will not be used.
 2. Download and install [eclipse](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/indigo/SR2/eclipse-jee-indigo-SR2-win32.zip) (or another IDE/editor. Notice that the present documentation is prepared for eclipse) Configure the environment variables if you want to work with the system console.
@@ -10,3 +10,10 @@ Sections A and B will be necessary if you want to start programming part of the 
 (**Aquí no he afegit la variable d'entorn MAVEN_OPTS. S'han d'afegir???**)
 4. Download and install [jBoss 4.2.3](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/). Notice that this is not the latest version of jBoss. The zip file can be unziped wherever you want. Then, from eclipse (or other) configure it following these [instructions](http://ist.berkeley.edu/as-ag/tools/howto/jboss-eclipse.html). Do not worry about the Prerequisites. Only follow the "Create a localhost-only server configuration in Eclipse" section.
 
+# B. github register and new stable branch fork
+
+1. If you do not have a github user, go to the [github site](https://github.com/) and register.
+2. Once registered, go to [the kPAX repo](https://github.com/jsanchezramos/k-pax). This is the repo of the current stable branch of the kPAX project. Create a new branch from this one by forking it. That will be your work branch.
+3. Install github (local) in your computer. Follow the instructions in [the github help page](http://help.github.com/win-set-up-git/). Do not forget to add your SSH key to github.
+4. Clone the repo from the "Git bash" just installed, following [these instructions](http://help.github.com/fork-a-repo/) (notice that you only need to execute the first steps). This will bring a copy of the project to your hard disk allowing 
+to work locally.

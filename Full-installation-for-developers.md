@@ -17,3 +17,12 @@ Sections A and B will be necessary if you want to start programming part of the 
 3. Install github (local) in your computer. Follow the instructions in [the github help page](http://help.github.com/win-set-up-git/). Do not forget to add your SSH key to github.
 4. Clone the repo from the "Git bash" just installed, following [these instructions](http://help.github.com/fork-a-repo/) (notice that you only need to execute the first steps). This will bring a copy of the project to your hard disk allowing 
 to work locally.
+5. **Falta afegir la construcció del projecte amb mvn i la configuració de la base de dades**
+
+# C. WAMP structure
+
+1. Install a WAMP structure (e.g. WAMP, XAMPP, etc.).
+
+# D. elgg code
+
+1. Download elgg code (version 1.8.X) [from the elgg download page](http://www.elgg.org/download.php) and install it in your hard disk.

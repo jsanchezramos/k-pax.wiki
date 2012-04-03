@@ -27,9 +27,15 @@ to work locally.
 
 1. Download elgg code (version 1.8.X) [from the elgg download page](http://www.elgg.org/download.php) and install it in your hard disk. 
 2 Guardar su contenido en la carpeta www del servidor (wamp/xammp).
-3 crear la base de datos elgg (vacia)
-4 tener en cuenta tener en el archivo http.conf tener el AllowOverrride ALL
-5 activar rewritemodule en wampserver
-6 ten en cuenta que elgg te pedira una carpeta contenedora para los temporales.
-4 Arrancar el wamp/xammp , una vez arrancado en el navegador ponemos localhost mas el nombre de la carpeta.
+3 crear la base de datos elgg (vacia) http://locahost/phpmyadmin
+= instalacion http://localhost/elgg
+ 1 activar rewritemodule en wampserver
+ 2 confirmnar en el archivo http.conf tener el AllowOverrride ALL
+ 3 ten en cuenta que elgg te pedira una carpeta contenedora para los temporales.
+ 4 Arrancar el wamp/xammp , una vez arrancado en el navegador ponemos localhost mas el nombre de la carpeta.
 por ejemplo http://locahost/elgg
+ 5 copiar el contenido a la carpeta mod,s del proyecto elgg . Una vez copiado se activa desde administración.
+ 6 activar los modulos apiadmin 1.8b1, kpax y likes kpax, antes de activar likes kpax desactivar likes.
+ 
+
+ 

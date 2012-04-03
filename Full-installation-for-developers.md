@@ -13,6 +13,13 @@ Sections A and B will be necessary if you want to start programming part of the 
 
 5 . en la raiz del proyecto de java, ejecutar el comando mvn install, se utiliza para obtener todas las librerias necessaries para el correcto funcionamiento de la plataforma.
 
+6. despues de ejecutar mvn install, ejecutar mvn eclipse:eclipse para que todas las variables de eclipse las dectecte correctamente.
+7. Dentro de eclipse crear la variable m2_repo , vas a propiedades del proyecto --> java build path --> add variable --> y creas una variable con el nombre M2_REPO con la ruta del repositorio por ejemplo : /user/juanfra/.m2/repository/
+
+8 y cada vez que quieras compilar tienes que ejecutar el siguiente comando : mvn -Denv=local clean package 
+
+en el pom.xml tienes que modificar el tag <jbossdeployhome>\Users\juanfrasr\servidor\jboss-4.2.3-1.GA\server\default\deploy</jbossdeployhome> y editar por donde esta nuestro servidor.
+
 
 
  

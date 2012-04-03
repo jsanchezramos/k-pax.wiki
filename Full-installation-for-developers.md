@@ -4,10 +4,7 @@ Sections A and B will be necessary if you want to start programming part of the 
 
 # A. Java-based programming infrastructure
 
-1. Download and install  [Java SE Development kil 6] (http://www.oracle.com/technetwork/java/javaee/downloads/index.html). Do not worry about glassfish3 configuration (wich comes in the installation) since it will not be used.
-
-http://www.oracle.com/technetwork/java/javase/documentation/install-windows-152927.html
-
+1. Download and install  [Java SE Development kil 6] (http://www.oracle.com/technetwork/java/javase/downloads/jdk-6u31-download-1501634.html). For installation Windows instructions go [here](http://www.oracle.com/technetwork/java/javase/documentation/install-windows-152927.html).
 2. Download and install [eclipse](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/indigo/SR2/eclipse-jee-indigo-SR2-win32.zip) (or another IDE/editor. Notice that the present documentation is prepared for eclipse) Configure the environment variables if you want to work with the system console.
 3. Download and install [maven 3.0.3 or later](http://http://maven.apache.org/). Follow the instructions in [the maven installation web](http://maven.apache.org/download.html#Installation).
 (**Aquí no he afegit la variable d'entorn MAVEN_OPTS. S'han d'afegir???**)

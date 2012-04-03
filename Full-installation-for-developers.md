@@ -10,6 +10,12 @@ Sections A and B will be necessary if you want to start programming part of the 
 (**Aquí no he afegit la variable d'entorn MAVEN_OPTS. S'han d'afegir???**)
 4. Download and install [jBoss 4.2.3](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/). Notice that this is not the latest version of jBoss. The zip file can be unziped wherever you want. Then, from eclipse (or other) configure it following these [instructions](http://ist.berkeley.edu/as-ag/tools/howto/jboss-eclipse.html). Do not worry about the Prerequisites. Only follow the "Create a localhost-only server configuration in Eclipse" section.
 
+
+5 . en la raiz del proyecto de java, ejecutar el comando mvn install, se utiliza para obtener todas las librerias necessaries para el correcto funcionamiento de la plataforma.
+
+
+
+ 
 # B. github register and new stable branch fork
 
 1. If you do not have a github user, go to the [github site](https://github.com/) and register.

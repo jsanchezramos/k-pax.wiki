@@ -25,4 +25,11 @@ to work locally.
 
 # D. elgg code
 
-1. Download elgg code (version 1.8.X) [from the elgg download page](http://www.elgg.org/download.php) and install it in your hard disk.
+1. Download elgg code (version 1.8.X) [from the elgg download page](http://www.elgg.org/download.php) and install it in your hard disk. 
+2 Guardar su contenido en la carpeta www del servidor (wamp/xammp).
+3 crear la base de datos elgg (vacia)
+4 tener en cuenta tener en el archivo http.conf tener el AllowOverrride ALL
+5 activar rewritemodule en wampserver
+6 ten en cuenta que elgg te pedira una carpeta contenedora para los temporales.
+4 Arrancar el wamp/xammp , una vez arrancado en el navegador ponemos localhost mas el nombre de la carpeta.
+por ejemplo http://locahost/elgg

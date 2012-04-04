@@ -1,6 +1,6 @@
 **(this page is under construction)**
 
-Sections A and B will be necessary if you want to start programming part of the core of kPAX. That is the services which allow to communicate external programs (e.g. games, mobile/web apps, elgg plugins, etc.) with the platform, the data base, etc. These services are pregrammed in Java.
+Notice this is a big project, so there are lots of different modules, libraries, dependencies, etc. That makes it a little complicated to configure it. Here you can find the steps to prepare everything you need to develop new plugins and/or services.
 
 # A. Java-based programming infrastructure
 
@@ -30,16 +30,12 @@ to work locally.
 # D. elgg code
 
 1. Download elgg code (version 1.8.X) [from the elgg download page](http://www.elgg.org/download.php) and install it in your hard disk. 
-2 Guardar su contenido en la carpeta www del servidor (wamp/xammp).
-3 crear la base de datos elgg (vacia) http://locahost/phpmyadmin
-= instalacion http://localhost/elgg
- 1 activar rewritemodule en wampserver
- 2 confirmnar en el archivo http.conf tener el AllowOverrride ALL
- 3 ten en cuenta que elgg te pedira una carpeta contenedora para los temporales.
- 4 Arrancar el wamp/xammp , una vez arrancado en el navegador ponemos localhost mas el nombre de la carpeta.
-por ejemplo http://locahost/elgg
- 5 copiar el contenido a la carpeta mod,s del proyecto elgg . Una vez copiado se activa desde administración.
- 6 activar los modulos apiadmin 1.8b1, kpax y likes kpax, antes de activar likes kpax desactivar likes.
- 
-
- 
+2. Save the content in the www folder of the wamp/xammp server.
+3. Create an empty elgg database (in a browser, go to http://locahost/phpmyadmin).
+4. Install elgg by http://localhost/elgg.
+5. Activate the rewritemodule in wampserver.
+6. Check that the http.conf file has got the AllowOverrride set to ALL.
+7. elgg will ask for a temporal folder. You can create one wherever you prefer in the hard disk.
+8. Start wamp/xammp. Once started, go to localhost/FOLDERNAME (for instance http://locahost/elgg).
+9. Copy mod folder's content from elgg project. Once copied, activate it from Administration.
+10. Activate the apiadmin 1.8b1, kpax and likes kpax modules (deactivate likes before activating likes kpax) from the elgg Administration page.

@@ -4,24 +4,15 @@ Sections A and B will be necessary if you want to start programming part of the 
 
 # A. Java-based programming infrastructure
 
-1. Download and install  [Java SE Development kil 6] (http://www.oracle.com/technetwork/java/javase/downloads/jdk-6u31-download-1501634.html). For installation Windows instructions go [here](http://www.oracle.com/technetwork/java/javase/documentation/install-windows-152927.html).
-2. Download and install [eclipse](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/indigo/SR2/eclipse-jee-indigo-SR2-win32.zip) (or another IDE/editor. Notice that the present documentation is prepared for eclipse) Configure the environment variables if you want to work with the system console.
+1. Download and install  [Java SE Development kit 6] (http://www.oracle.com/technetwork/java/javase/downloads/jdk-6u31-download-1501634.html). For installation instructions (for Windows) go [here](http://www.oracle.com/technetwork/java/javase/documentation/install-windows-152927.html).
+2. Download and install [eclipse](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/indigo/SR2/eclipse-jee-indigo-SR2-win32.zip) (or another IDE/editor. Notice that the present documentation is prepared for eclipse) Do not forget to configure the environment variables after the installation.
 3. Download and install [maven 3.0.3 or later](http://http://maven.apache.org/). Follow the instructions in [the maven installation web](http://maven.apache.org/download.html#Installation).
-(**Aquí no he afegit la variable d'entorn MAVEN_OPTS. S'han d'afegir???**)
 4. Download and install [jBoss 4.2.3](http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.2.3.GA/). Notice that this is not the latest version of jBoss. The zip file can be unziped wherever you want. Then, from eclipse (or other) configure it following these [instructions](http://ist.berkeley.edu/as-ag/tools/howto/jboss-eclipse.html). Do not worry about the Prerequisites. Only follow the "Create a localhost-only server configuration in Eclipse" section.
-
-
-5 . en la raiz del proyecto de java, ejecutar el comando mvn install, se utiliza para obtener todas las librerias necessaries para el correcto funcionamiento de la plataforma.
-
-6. despues de ejecutar mvn install, ejecutar mvn eclipse:eclipse para que todas las variables de eclipse las dectecte correctamente.
-7. Dentro de eclipse crear la variable m2_repo , vas a propiedades del proyecto --> java build path --> add variable --> y creas una variable con el nombre M2_REPO con la ruta del repositorio por ejemplo : /user/juanfra/.m2/repository/
-
-8 y cada vez que quieras compilar tienes que ejecutar el siguiente comando : mvn -Denv=local clean package 
-
-en el pom.xml tienes que modificar el tag <jbossdeployhome>\Users\juanfrasr\servidor\jboss-4.2.3-1.GA\server\default\deploy</jbossdeployhome> y editar por donde esta nuestro servidor.
-
-
-
+5 . Open a command window and, having moved to the Java project root, execute the command "mvn install" to get all the necessary libraries for the platform right operation.
+6. If everything went right, execute "mvn eclipse:eclipse" in order to make eclipse correctly detect all the variables.
+7. In eclipse, create the M2_REPO variable. To do that, go to Project properties --> Java build path --> Add variable --> Create a new variable with name M2_REPO with the repository route (for instance /user/juanfra/.m2/repository/)
+8. Execute mvn -Denv=local clean package. **Notice that this step has to be repeated every time the developer wants to compile**.
+9. Modify tag <jbossdeployhome>\Users\juanfrasr\servidor\jboss-4.2.3-1.GA\server\default\deploy</jbossdeployhome> to the path where our serve is placed. This is made in the pom.xml file.
  
 # B. github register and new stable branch fork
 

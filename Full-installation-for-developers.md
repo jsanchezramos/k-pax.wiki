@@ -2,7 +2,15 @@
 
 Notice this is a big project, so there are lots of different modules, libraries, dependencies, etc. That makes it a little complicated to configure it. Here you can find the steps to prepare everything you need to develop new plugins and/or services.
 
-# A. Java-based programming infrastructure
+# A. github register and new stable branch fork
+
+1. If you do not have a github user, go to the [github site](https://github.com/) and register.
+2. Once registered, go to [the kPAX repo](https://github.com/jsanchezramos/k-pax). This is the repo of the current stable branch of the kPAX project. Create a new branch from this one by forking it. That will be your work branch.
+3. Install github (local) in your computer. Follow the instructions in [the github help page](http://help.github.com/win-set-up-git/). Do not forget to add your SSH key to github.
+4. Clone the repo from the "Git bash" just installed, following [these instructions](http://help.github.com/fork-a-repo/) (notice that you only need to execute the first steps). This will bring a copy of the project to your hard disk allowing 
+to work locally.
+
+# B. Java-based programming infrastructure
 
 1. Download and install  [Java SE Development kit 6] (http://www.oracle.com/technetwork/java/javase/downloads/jdk-6u31-download-1501634.html). For installation instructions (for Windows) go [here](http://www.oracle.com/technetwork/java/javase/documentation/install-windows-152927.html).
 2. Download and install [eclipse](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/indigo/SR2/eclipse-jee-indigo-SR2-win32.zip) (or another IDE/editor. Notice that the present documentation is prepared for eclipse) Do not forget to configure the environment variables after the installation.
@@ -13,15 +21,6 @@ Notice this is a big project, so there are lots of different modules, libraries,
 7. In eclipse, create the M2_REPO variable. To do that, go to Project properties --> Java build path --> Add variable --> Create a new variable with name M2_REPO with the repository route (for instance /user/juanfra/.m2/repository/)
 8. Execute mvn -Denv=local clean package. **Notice that this step has to be repeated every time the developer wants to compile**.
 9. Modify tag <jbossdeployhome>\Users\juanfrasr\servidor\jboss-4.2.3-1.GA\server\default\deploy</jbossdeployhome> to the path where our serve is placed. This is made in the pom.xml file.
- 
-# B. github register and new stable branch fork
-
-1. If you do not have a github user, go to the [github site](https://github.com/) and register.
-2. Once registered, go to [the kPAX repo](https://github.com/jsanchezramos/k-pax). This is the repo of the current stable branch of the kPAX project. Create a new branch from this one by forking it. That will be your work branch.
-3. Install github (local) in your computer. Follow the instructions in [the github help page](http://help.github.com/win-set-up-git/). Do not forget to add your SSH key to github.
-4. Clone the repo from the "Git bash" just installed, following [these instructions](http://help.github.com/fork-a-repo/) (notice that you only need to execute the first steps). This will bring a copy of the project to your hard disk allowing 
-to work locally.
-5. **Falta afegir la construcció del projecte amb mvn i la configuració de la base de dades**
 
 # C. WAMP structure
 

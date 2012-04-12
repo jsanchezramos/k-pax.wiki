@@ -33,8 +33,8 @@ to work locally.
 3. Start the WAMP server and all services.
 4. Create an empty database for elgg (in a browser, go to http://locahost/phpmyadmin).
 5. Activate the rewritemodule in wampserver.
-6. Install elgg from http://localhost/elgg-1.8.3/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
-7. elgg will ask for a temporal folder. You can create one wherever you prefer in the hard disk.
+6. During the installation (next step) you will be asked for a temporal folder. Create it wherever you prefer, in the hard disk.
+7. Install elgg from http://localhost/elgg-1.8.3/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
 8. Start wamp/xammp. Once started, go to localhost/FOLDERNAME (for instance http://locahost/elgg).
 9. Copy mod folder's content from elgg project. Once copied, activate it from Administration.
 10. Activate the apiadmin 1.8b1, kpax and likes kpax modules (deactivate likes before activating likes kpax) from the elgg Administration page.

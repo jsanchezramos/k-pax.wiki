@@ -35,5 +35,8 @@ to work locally.
 5. Activate the rewritemodule in wampserver.
 6. During the installation (next step) you will be asked for a temporal folder. Create it wherever you prefer, in the hard disk.
 7. Install elgg from http://localhost/elgg-1.8.3/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
-8. Go to localhost/FOLDERNAME (for instance http://locahost/elgg) and copy mod folder's content from elgg project. Once copied, activate it from Administration.
+8. Go to localhost/FOLDERNAME (for instance http://locahost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.
 9. Activate the apiadmin 1.8b1, kpax and likes kpax modules (deactivate likes before activating likes kpax) from the elgg Administration page.
+10. Now, create a key pair in API administration. Include it in the following files:
+* /www/elgg/mods/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";
+* /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";

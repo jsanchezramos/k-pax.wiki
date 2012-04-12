@@ -28,7 +28,7 @@ to work locally.
 
 # D. elgg code
 
-1. Download elgg code (version 1.8.X) [from the elgg download page](http://www.elgg.org/download.php).
+1. Download elgg code (version 1.8.X) from the [elgg download page](http://www.elgg.org/download.php).
 2. Save the content in the www folder of the wamp/xammp server.
 3. Create an empty elgg database (in a browser, go to http://locahost/phpmyadmin).
 4. Install elgg by http://localhost/elgg.

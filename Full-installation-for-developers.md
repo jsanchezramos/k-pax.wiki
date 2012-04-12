@@ -30,7 +30,7 @@ to work locally.
 
 1. Download elgg code (version 1.8.X) from the [elgg download page](http://www.elgg.org/download.php).
 2. Save the content in the www folder of the wamp/xammp server.
-3. Create an empty elgg database (in a browser, go to http://locahost/phpmyadmin).
+3. Create an empty database for elgg (in a browser, go to http://locahost/phpmyadmin).
 4. Install elgg by http://localhost/elgg.
 5. Activate the rewritemodule in wampserver.
 6. Check that the http.conf file has got the AllowOverrride set to ALL.

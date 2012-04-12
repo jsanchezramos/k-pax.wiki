@@ -38,5 +38,5 @@ to work locally.
 8. Go to localhost/FOLDERNAME (for instance http://locahost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.
 9. Activate the apiadmin 1.8b1, kpax and likes kpax modules (deactivate likes before activating likes kpax) from the elgg Administration page.
 10. Now, create a key pair in API administration. Include it in the following files:
-* /www/elgg/mods/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";
-* /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";
+    * /www/elgg/mods/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";
+    * /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";

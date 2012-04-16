@@ -1,14 +1,13 @@
 **(this page is under construction)**
 
-Notice this is a big project, so there are lots of different modules, libraries, dependencies, etc. That makes it a little complicated to configure it. Here you can find the steps to prepare everything you need to develop new plugins and/or services.
+Notice this is a big project, so there are lots of different modules, libraries, dependencies, etc. That makes it a bit complicated to configure. Here you can find the steps to prepare everything you need to develop new plugins and/or services.
 
 # A. github register and new stable branch fork
 
 1. If you do not have a github user, go to the [github site](https://github.com/) and register.
 2. Once registered, go to [the kPAX repo](https://github.com/jsanchezramos/k-pax). This is the repo of the current **stable** branch of the kPAX project. Create a new branch from this one by forking it. That will be your work branch.
 3. Install github (local) in your computer. Follow the instructions in [the github help page](http://help.github.com/win-set-up-git/). Do not forget to add your SSH key to github.
-4. Clone the repo from the "Git bash" just installed, following [these instructions](http://help.github.com/fork-a-repo/) (notice that you only need to execute the first steps). This will bring a copy of the project to your hard disk allowing 
-to work locally.
+4. Clone the repo from the "Git bash" just installed, following [these instructions](http://help.github.com/fork-a-repo/) (notice that you only need to execute the first steps). This will bring a copy of the project to your hard disk allowing to work locally.
 
 # B. Java-based programming infrastructure
 
@@ -20,7 +19,7 @@ to work locally.
 6. If everything went right, execute "mvn eclipse:eclipse" in order to make eclipse correctly detect all the variables.
 7. In eclipse, create the M2_REPO variable. To do that, go to Project properties --> Java build path --> Add variable --> Create a new variable with name M2_REPO with the repository route (for instance /user/juanfra/.m2/repository/)
 8. Execute mvn -Denv=local clean package. **Notice that this step has to be repeated every time the developer wants to compile**.
-9. Modify tag <jbossdeployhome>\Users\juanfrasr\servidor\jboss-4.2.3-1.GA\server\default\deploy</jbossdeployhome> to the path where our serve is placed. This is made in the **pom.xml** file.
+9. Modify tag <jbossdeployhome>\Users\juanfrasr\servidor\jboss-4.2.3-1.GA\server\default\deploy</jbossdeployhome> to the path where your server is located. This has to be done in the **pom.xml** file.
 
 # C. WAMP structure
 

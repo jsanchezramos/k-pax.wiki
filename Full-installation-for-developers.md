@@ -18,8 +18,8 @@ Notice this is a big project, so there are lots of different modules, libraries,
 5. Open a command window and, having moved to the Java project root, execute the command "mvn install" to get all the necessary libraries for the platform right operation.
 6. If everything went right, execute "mvn eclipse:eclipse" in order to make eclipse correctly detect all the variables.
 7. In eclipse, create the M2_REPO variable. To do that, go to Project properties --> Java build path --> Add variable --> Create a new variable with name M2_REPO with the repository route (for instance /user/juanfra/.m2/repository/)
-8. Execute mvn -Denv=local clean package. **Notice that this step has to be repeated every time the developer wants to compile**.
-9. Modify tag <jbossdeployhome>\Users\juanfrasr\servidor\jboss-4.2.3-1.GA\server\default\deploy</jbossdeployhome> to the path where your server is located. This has to be done in the **pom.xml** file.
+8. Modify tag <jbossdeployhome>\Users\juanfrasr\servidor\jboss-4.2.3-1.GA\server\default\deploy</jbossdeployhome> to the path where your server is located. This has to be done in the **pom.xml** file.
+9. Execute mvn -Denv=local clean package. **Notice that this step has to be repeated every time the developer wants to compile**.
 10. Add mysql connector/j library to JBoss. This step needs to be done since no other process will take care of it so download the current version of it for your platform (see: http://www.mysql.com/downloads/connector/j/) and copy the contained compressed jar (i.e.: mysql-connector-java-5.1.19-bin.jar) to the directory: $JBOSS_HOME/server/default/lib, in this way the server will have access to the mysql connection once the application has been deployed.
 
 # C. WAMP structure
@@ -31,12 +31,12 @@ Notice this is a big project, so there are lots of different modules, libraries,
 1. Download elgg code (version 1.8.X) from the [elgg download page](http://www.elgg.org/download.php).
 2. Save the content in the www folder of the wamp/xammp server. 
 3. Start the wamp/xammp server and all services.
-4. Create an empty database for elgg (in a browser, go to http://locahost/phpmyadmin).
+4. Create an empty database for elgg (in a browser, go to http://localhost/phpmyadmin).
 5. Activate the rewritemodule in wampserver.
 6. During the installation (next step) you will be asked for a temporal folder. Create it wherever you prefer, in the hard disk.
 7. Install elgg from http://localhost/elgg-1.8.3/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
-8. Go to localhost/FOLDERNAME (for instance http://locahost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.
-9. Activate the apiadmin 1.8b1, kpax and likes kpax modules (deactivate likes before activating likes kpax) from the elgg Administration page.
+8. Go to localhost/FOLDERNAME (for instance http://localhost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.
+9. Activate the apiadmin 1.8b1, kpax and likeskpax modules (important:deactivate likes before activating likeskpax or you will get a blank page from which it is difficult to recover) from the elgg Administration page.
 10. Now, create a key pair in API administration. Include it in the following files:
     * /www/elgg/mods/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";
     * /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";

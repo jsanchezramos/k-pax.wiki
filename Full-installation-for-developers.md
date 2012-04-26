@@ -43,19 +43,20 @@ Notice this is a big project, so there are lots of different modules, libraries,
 
 Troubleshooting:
 Once everything has been set up, the Jboss server can throw errors at start up similar to:
-@
-18:59:55,739 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.PackagesResourceConfig init
-INFO: Scanning for root resource and provider classes in the packages:
+
+    18:59:55,739 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.PackagesResourceConfig init
+    INFO: Scanning for root resource and provider classes in the packages:
   uoc.edu.svrKpax.rest
-18:59:55,788 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.ScanningResourceConfig logClasses
-INFO: Root resource classes found:
-  class uoc.edu.svrKpax.rest.Jsonp
-  class uoc.edu.svrKpax.rest.User
-  class uoc.edu.svrKpax.rest.Games
-18:59:55,789 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.ScanningResourceConfig init
-INFO: No provider classes found.
-18:59:55,864 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.server.impl.application.WebApplicationImpl _initiate
-@
+    18:59:55,788 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.ScanningResourceConfig logClasses
+    INFO: Root resource classes found:
+      class uoc.edu.svrKpax.rest.Jsonp
+      class uoc.edu.svrKpax.rest.User
+      class uoc.edu.svrKpax.rest.Games
+    18:59:55,789 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.ScanningResourceConfig init
+    INFO: No provider classes found.
+    18:59:55,864 ERROR [STDERR] 24-abr-2012 18:59:55 
+    com.sun.jersey.server.impl.application.WebApplicationImpl _initiate
+
 
 These errors are Jersey framework configuration related and can be safely ignored.
 

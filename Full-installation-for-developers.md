@@ -40,3 +40,45 @@ Notice this is a big project, so there are lots of different modules, libraries,
 10. Now, create a key pair in API administration. Include it in the following files:
     * /www/elgg/mods/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";
     * /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";
+
+Troubleshooting:
+Once everything has been set up, the Jboss server can throw errors at start up similar to:
+> 
+18:59:55,739 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.PackagesResourceConfig init
+INFO: Scanning for root resource and provider classes in the packages:
+  uoc.edu.svrKpax.rest
+18:59:55,788 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.ScanningResourceConfig logClasses
+INFO: Root resource classes found:
+  class uoc.edu.svrKpax.rest.Jsonp
+  class uoc.edu.svrKpax.rest.User
+  class uoc.edu.svrKpax.rest.Games
+18:59:55,789 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.ScanningResourceConfig init
+INFO: No provider classes found.
+18:59:55,864 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.server.impl.application.WebApplicationImpl _initiate
+>
+These errors are related to the Jersey framework configuration and can be safely ignored.
+
+Other troubles can arise in a Mac computer environment:
+
+- JDK 1.6 related, if running Maven you get the message:
+[WARNING] Workspace defines a VM that does not contain a valid jre/lib/rt.jar: /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
+
+ then use the solution outlined in the message and the fourth comment on the link:
+http://bruehlicke.blogspot.com.es/2009/11/missing-rtjar-mac-os-x-using-proguard.html
+
+- Jboss manual start related. If on start you get the message:
+$ ./run.sh
+./run.sh: line 89: ulimit: open files: cannot modify limit: Invalid argument
+run.sh: Could not set maximum file descriptor limit: unlimited
+
+then a possible workaround is execute
+$ sysctl -n kern.maxfilesperproc
+10240 
+
+i canviar a la linia 89 de run.sh on posa:
+MAX_FD="unlimited"
+
+per
+MAX_FD="10240" 
+
+More info in: https://issues.jboss.org/browse/JBAS-4948

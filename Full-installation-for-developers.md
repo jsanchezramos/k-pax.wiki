@@ -74,13 +74,13 @@ $ ./run.sh
 run.sh: Could not set maximum file descriptor limit: unlimited
 
 then a possible workaround is execute
-$ sysctl -n kern.maxfilesperproc
-10240 
-
-i canviar a la linia 89 de run.sh on posa:
-MAX_FD="unlimited"
-
-per
-MAX_FD="10240" 
+    $ sysctl -n kern.maxfilesperproc
+    10240 
+    
+    i canviar a la linia 89 de run.sh on posa:
+    MAX_FD="unlimited"
+    
+    per
+    MAX_FD="10240" 
 
 More info in: https://issues.jboss.org/browse/JBAS-4948

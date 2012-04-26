@@ -46,7 +46,7 @@ Once everything has been set up, the Jboss server can throw errors at start up s
 
     18:59:55,739 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.PackagesResourceConfig init
     INFO: Scanning for root resource and provider classes in the packages:
-  uoc.edu.svrKpax.rest
+      uoc.edu.svrKpax.rest
     18:59:55,788 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.ScanningResourceConfig logClasses
     INFO: Root resource classes found:
       class uoc.edu.svrKpax.rest.Jsonp

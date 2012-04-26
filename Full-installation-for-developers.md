@@ -43,7 +43,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
 
 Troubleshooting:
 Once everything has been set up, the Jboss server can throw errors at start up similar to:
-> 
+@
 18:59:55,739 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.PackagesResourceConfig init
 INFO: Scanning for root resource and provider classes in the packages:
   uoc.edu.svrKpax.rest
@@ -55,8 +55,9 @@ INFO: Root resource classes found:
 18:59:55,789 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.ScanningResourceConfig init
 INFO: No provider classes found.
 18:59:55,864 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.server.impl.application.WebApplicationImpl _initiate
->
-These errors are related to the Jersey framework configuration and can be safely ignored.
+@
+
+These errors are Jersey framework configuration related and can be safely ignored.
 
 Other troubles can arise in a Mac computer environment:
 

@@ -26,7 +26,13 @@ Notice this is a big project, so there are lots of different modules, libraries,
 
 1. Install a WAMP structure (e.g. WAMP, XAMPP, etc.).
 
-# D. elgg code
+# C. MySQL database
+
+1. Use the script in the folder doc/sql in the k-pax project to create an empty database.
+2. Once the database has been created, edit the file srvKpax-ds.xml and include the database configuration (host, port, user, password), and store this file where the application is deployed, for instance /home/server/jboss/server/default/deploy/*
+
+
+# E. elgg code
 
 1. Download elgg code (version 1.8.X) from the [elgg download page](http://www.elgg.org/download.php).
 2. Save the content in the www folder of the wamp/xammp server. 

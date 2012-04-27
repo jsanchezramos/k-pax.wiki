@@ -62,25 +62,25 @@ These errors are Jersey framework configuration related and can be safely ignore
 
 Other troubles can arise in a Mac computer environment:
 
-JDK 1.6 related, if running Maven you get the message:
-    [WARNING] Workspace defines a VM that does not contain a valid jre/lib/rt.jar: /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
-    
-     then use the solution outlined in the message and the fourth comment on the link:
-    http://bruehlicke.blogspot.com.es/2009/11/missing-rtjar-mac-os-x-using-proguard.html
-    
-Jboss manual start related. If on start you get the message:
-    $ ./run.sh
-   ./run.sh: line 89: ulimit: open files: cannot modify limit: Invalid argument
-    run.sh: Could not set maximum file descriptor limit: unlimited
-    
-    then a possible workaround is to execute
-        $ sysctl -n kern.maxfilesperproc
-        10240 
-        
-   and change line 89 of run.sh, where it says:
-        MAX_FD="unlimited"
-         
-         by
-        MAX_FD="10240" (where 10240 is the number obtained in the previous step) 
-    
-    More info in: https://issues.jboss.org/browse/JBAS-4948
+	JDK 1.6 related, if running Maven you get the message:
+		[WARNING] Workspace defines a VM that does not contain a valid jre/lib/rt.jar: /System/Library/Java/JavaVirtualMachines/1.6.0.jdk/Contents/Home
+			    
+		then use the solution outlined in the message and the fourth comment on the link:
+		http://bruehlicke.blogspot.com.es/2009/11/missing-rtjar-mac-os-x-using-proguard.html
+		    
+	Jboss manual start related. If on start you get the message:
+		$ ./run.sh
+		./run.sh: line 89: ulimit: open files: cannot modify limit: Invalid argument
+		run.sh: Could not set maximum file descriptor limit: unlimited
+		  
+		then a possible workaround is to execute
+		$ sysctl -n kern.maxfilesperproc
+		10240 
+		       
+		and change line 89 of run.sh, where it says:
+		MAX_FD="unlimited"
+			 
+		by
+		MAX_FD="10240" (where 10240 is the number obtained in the previous step) 
+		    
+		More info in: https://issues.jboss.org/browse/JBAS-4948

@@ -10,11 +10,11 @@ The mods-kpax version of apiadmin issues some errors when invoked, namely:
 These can be avoided by editing the code and substituting the lines numbered by the ones below in:
     
     /Library/WebServer/Documents/elgg/mod/apiadmin/views/default/apiadmin/forms/add_key.php:3
-        `$ref_control = elgg_view('input/text', array('name' => 'ref'));`
+        $ref_control = elgg_view('input/text', array('name' => 'ref'));
     
     /Library/WebServer/Documents/elgg/mod/apiadmin/views/default/object/api_key.php:26
-        `if (elgg_is_admin_logged_in()) {`
+        if (elgg_is_admin_logged_in()) {
     
     /Library/WebServer/Documents/elgg/mod/apiadmin/views/default/object/api_key.php:36
-         `echo elgg_view_image_block($icon, $info);`
+         echo elgg_view_image_block($icon, $info);
     

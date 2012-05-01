@@ -44,7 +44,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
 8. Go to localhost/FOLDERNAME (for instance http://localhost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.
 9. Activate the apiadmin 1.8b1, kpax and likeskpax modules in the elgg Administration page 
   Important notes:
-   *  the apiadmin 1.8b1 delivered in mods-kpax is broken, there is a new version in the author's page but it has not been tested in this environment. The code can be edited following this [REF] instructions for a workaround. 
+   *  the apiadmin 1.8b1 delivered in mods-kpax is broken, there is a new version in the author's page but it has not been tested in this environment. The code can be edited following [instructions for a workaround](https://github.com/jsanchezramos/k-pax/wiki/Instructions-to-patch-apidamin-1.8b1). 
    * deactivate "likes" (Elgg module) before activating likeskpax module or you will get a blank page in admin from which it is difficult to recover.
 10. Now, create a key pair in API administration. Include it in the following files:
     * /www/elgg/mods/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";

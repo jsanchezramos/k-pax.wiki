@@ -43,9 +43,9 @@ Notice this is a big project, so there are lots of different modules, libraries,
 7. Install elgg from http://localhost/elgg-1.8.3/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
 8. Go to localhost/FOLDERNAME (for instance http://localhost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.
 9. Activate the apiadmin 1.8b1, kpax and likeskpax modules in the elgg Administration page 
-  Important notes here:
-   a) the apiadmin 1.8b1 delivered in mods-kpax is broken, there is a new version in the authors page but it has not been tested in this environment. The code can be edited following this instructions for a workaround. 
-   b) deactivate "likes" (Elgg module) before activating likeskpax module or you will get a blank page in admin from which it is difficult to recover.
+  Important notes:
+   *  the apiadmin 1.8b1 delivered in mods-kpax is broken, there is a new version in the author's page but it has not been tested in this environment. The code can be edited following this [REF] instructions for a workaround. 
+   * deactivate "likes" (Elgg module) before activating likeskpax module or you will get a blank page in admin from which it is difficult to recover.
 10. Now, create a key pair in API administration. Include it in the following files:
     * /www/elgg/mods/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";
     * /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";

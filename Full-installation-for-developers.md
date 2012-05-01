@@ -51,7 +51,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
     * /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";
 
 Troubleshooting:
-Once everything has been set up, the Jboss server can throw errors at start up similar to:
+Once everything has been set up, the Jboss server can throw errors at startup similar to:
 
     18:59:55,739 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.PackagesResourceConfig init
     INFO: Scanning for root resource and provider classes in the packages:

@@ -50,7 +50,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
     * /www/elgg/mod/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";
     * /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";
 
-Troubleshooting:
+## Troubleshooting:
 Once everything has been set up, the Jboss server can throw errors at startup similar to:
 
     18:59:55,739 ERROR [STDERR] 24-abr-2012 18:59:55 com.sun.jersey.api.core.PackagesResourceConfig init

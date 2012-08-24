@@ -40,7 +40,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
 4. Create an empty database for elgg (in a browser, go to http://localhost/phpmyadmin).
 5. Activate the rewrite module in wampserver.
 6. During the installation (next step) you will be asked for a temporal folder. Create it where you prefer, in the hard disk.
-7. Install elgg from http://localhost/elgg-1.8.3/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
+7. Install elgg from http://localhost/elgg-1.8.X/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
 8. Go to localhost/FOLDERNAME (for instance http://localhost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.
 9. Activate the apiadmin 1.8b1, kpax and likeskpax modules in the elgg Administration page 
   Important notes:

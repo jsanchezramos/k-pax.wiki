@@ -6,7 +6,7 @@ kPAX is an open social network with the main aim of helping people to learn thro
 
 # Developers
 
-If you are a developer and want to know how to prepare your PC to contribute to kPAX, go to the [[Full installation for developers]] page.
+If you are a developer and want to know how to prepare your PC to contribute to kPAX, go to the [[Full installation for developers]] (Windows) page.
 
 If you want to contribute or propose your own ideas you can go to the [[TODO list]].
 

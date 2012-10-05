@@ -38,7 +38,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
 2. Save the content in the www folder of the wamp/xammp server. 
 3. Start the wamp/xammp server and all services.
 4. Create an empty database for elgg (in a browser, go to http://localhost/phpmyadmin).
-5. Activate the rewrite module in wampserver.
+5. Activate the "rewrite_module" (Apache) and the "php_openssl" (PHP) in wampserver.
 6. During the installation (next step) you will be asked for a temporal folder. Create it where you prefer, in the hard disk.
 7. Install elgg from http://localhost/elgg-1.8.X/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
 8. Go to localhost/FOLDERNAME (for instance http://localhost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.

@@ -24,5 +24,6 @@ Here, as a developer, you can find a few ideas to complete kPAX:
 
 * Quiz-cup: This might be a quiz game but totally related to a global classification, and the idea is that you always play against somebody who is at most 10 positions before or after you. The idea is to have a very dynamic game.
 
+* Mathematics game: This could be a role-playing-like game, but, combats dice-rolling might be substituted by different level (depending on the enemy) mathematical problems. In fact, this may be applied to history, spelling, etc.
 
 Thank you very much for your help.

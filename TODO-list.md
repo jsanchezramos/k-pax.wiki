@@ -1,4 +1,6 @@
-Here, as a developer, you can find a few ideas to improve kPAX:
+Here, as a developer, you can find a few ideas to complete kPAX:
+
+**kPAX platform improvement**
 
 * A generic authentication module to be used by any platform (i.e. web, mobile, video consoles, etc.) allowing users to login with their users from other networks (e.g. UOC, Facebook, LinkedIn, etc.).
 
@@ -15,5 +17,12 @@ Here, as a developer, you can find a few ideas to improve kPAX:
 * A set of services to recover scores from the DB, rankings generation, etc. per game, league, group, etc.). 
 
 * Any other ideas?
+
+**Educational games**
+
+* Eco-games for children: The idea is to create a set of mini-games to help children to learn some basics on sustainability. They can be designed either for touch-screens or for normal PCs/consoles/etc. Examples of mini-games might be, for instance, a screen with a set of bins (with the corresponding colours denoting the kind of trash expected) and different elements appearing, which must touch, dragged and dropped in the bins. Another possibility is to design a 2D game where multiple players try to do the same but competing. The game mechanism can be similar to the game Bomber man, for instance.
+
+* Quiz-cup: This might be a quiz game but totally related to a global classification, and the idea is that you always play against somebody who is at most 10 positions before or after you. The idea is to have a very dynamic game.
+
 
 Thank you very much for your help.

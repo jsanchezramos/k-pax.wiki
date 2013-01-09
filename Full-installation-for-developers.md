@@ -49,6 +49,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
 10. Now, create a key pair in API administration. Include it in the following files:
     * /www/elgg/mod/kpax/lib/kpaxSrv.php -> $apikey = "YOUR KEY";
     * /src/main/java/uoc/edu/svrKpax/util/ConstantsKPAX.java -> public final static String ELGG_API_KEY ="YOUR KEY";
+11. Remember to compile the Java code by executing "mvn -Denv=local clean package".
 
 ## Troubleshooting:
 Once everything has been set up, the Jboss server can throw errors at startup similar to:

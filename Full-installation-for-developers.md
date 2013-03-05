@@ -24,7 +24,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
 
 # C. WAMP structure
 
-1. Install a WAMP structure (e.g. WAMP, XAMPP, etc.).
+1. Install a WAMP infrastructure (e.g. WAMP, XAMPP, etc.).
 
 # D. MySQL database
 

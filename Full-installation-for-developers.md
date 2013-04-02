@@ -44,7 +44,7 @@ Notice this is a big project, so there are lots of different modules, libraries,
 6. During the installation (next step) you will be asked for a temporal folder. Create it where you prefer, in the hard disk. Furthermore, create the 'elgg' database and a user with full privileges.
 7. Install elgg from http://localhost/elgg-1.8.X/install.php (write the corresponding version in your path). In the "Requirements check" step, check that the httpd.conf file has got the AllowOverrride set to ALL.
 8. Go to localhost/FOLDERNAME (for instance http://localhost/elgg) and copy [mod folder](https://github.com/jsanchezramos/mods-kpax)'s content from elgg project.
-9. Activate the apiadmin 1.8b1, kpax and likeskpax modules in the elgg Administration page. 
+9. Activate the apiadmin 1.8b1, kpax, login required and likeskpax modules in the elgg Administration page. 
   Important notes:
    *  the apiadmin 1.8b1 delivered in mods-kpax is broken, there is a new version in the author's page but it has not been tested in this environment. The code can be edited following [instructions for a workaround](https://github.com/jsanchezramos/k-pax/wiki/Instructions-to-patch-apidamin-1.8b1). 
    * deactivate "likes" (Elgg module) before activating likeskpax module or you will get a blank page in admin from which it is difficult to recover.
